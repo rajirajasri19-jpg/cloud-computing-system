@@ -1,4 +1,5 @@
 # Cloud Computing and Virtualization Project
+#python program
 
 print("-------------------------------------")
 print(" CLOUD COMPUTING AND VIRTUALIZATION")
@@ -58,3 +59,42 @@ while True:
         break
     else:
         print("Invalid Choice!")
+
+
+
+#html code
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Computing Project</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>☁️ Cloud Computing System</h1>
+    <p>Cloud Storage & Virtual Machine Management</p>
+</header>
+
+<div class="container">
+
+    <section class="card">
+        <h2>Cloud Storage</h2>
+        <input type="file" id="fileInput">
+        <button onclick="uploadFile()">Upload File</button>
+        <h3>Stored Files</h3>
+        <ul id="fileList"></ul>
+    </section>
+
+    <section class="card">
+        <h2>Virtual Machine Management</h2>
+        <div id="vmList"></div>
+    </section>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
